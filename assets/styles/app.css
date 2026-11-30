@@ -1,3 +1,25 @@
 body {
-    background-color: skyblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f6f8;
+}
+
+.menu {
+    background: #1f3a5f;
+    padding: 12px 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.contenu {
+    padding: 20px;
 }

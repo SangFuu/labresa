@@ -18,7 +18,15 @@
         <script src="https://cdn.jsdelivr.net/npm/frankenphp-hot-reload/+esm" type="module"></script>
         {% endif %}
     </head>
-    <body>
-        {% block body %}{% endblock %}
+        <body>
+        <nav class="menu">
+            <a href="{{ path('app_accueil') }}"> Accueil</a>
+            <a href="#"> Matériel</a>
+            <a href="#"> Mes réservations</a>
+        </nav>
+
+        <main class="contenu">
+            {% block body %}{% endblock %}
+        </main>
     </body>
 </html>
